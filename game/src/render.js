@@ -178,6 +178,7 @@ function renderEnd(root, game, actions) {
 // Draws the whole page for the game's current phase.
 export function renderGame(root, game, actions) {
   root.textContent = '';
+  root.className = 'page phase-' + game.phase;
   if (game.phase === 'cover') renderCover(root, actions);
   else if (game.phase === 'start') renderStart(root, actions);
   else if (game.phase === 'end') renderEnd(root, game, actions);
